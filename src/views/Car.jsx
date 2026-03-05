@@ -35,6 +35,17 @@ export default function Car() {
           <input type="radio" name="gender" value="ชาย" checked />
           <h3>35%</h3>
         </div>
+        <div className='mt-3'>
+          <h3>จำนวนเดือนที่ผ่อน</h3>
+          <select className='w-full border border-gray-400 rounded p-2 mb-3'>
+            <option value="24"selected>24 เดือน</option>
+            <option value="36">36 เดือน</option>
+            <option value="48">48 เดือน</option>
+            <option value="60">60 เดือน</option>
+            <option value="72">72 เดือน</option>
+            <option value="84">84 เดือน</option>
+          </select>
+        </div>
       </div>
 
       {/*คำนวน */}
